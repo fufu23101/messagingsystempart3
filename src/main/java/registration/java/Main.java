@@ -12,7 +12,7 @@ public class Main {
 
         Registration reg;
 
-        // ===== REGISTRATION LOOP =====
+        // ===== MY REGISTRATION LOOP =====
         while (true) {
             JOptionPane.showMessageDialog(null, "=== USER REGISTRATION ===");
 
@@ -51,7 +51,7 @@ public class Main {
             }
         }
 
-        // ===== PART 2: QuickChat MENU =====
+        // ===== QuickChat MENU =====
         JOptionPane.showMessageDialog(null, "Welcome to QuickChat!");
         MessageApp messageApp = new MessageApp();
         messageApp.startMessaging(); // This handles the numeric menu, loops, messages, JSON storage

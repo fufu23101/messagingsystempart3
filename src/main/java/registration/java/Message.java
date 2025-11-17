@@ -18,17 +18,16 @@ public class Message {
         this.recipient = recipient;
         this.messageText = messageText;
 
-        // Message ID = first 2 letters of sender + last 2 letters of recipient + messageNumber
-        this.messageID = sender.substring(0, 2).toUpperCase() + 
-                         recipient.substring(recipient.length() - 2).toUpperCase() + 
+        this.messageID = sender.substring(0, 2).toUpperCase() +
+                         recipient.substring(recipient.length() - 2).toUpperCase() +
                          messageNumber;
 
-        // Message hash = combine messageText length + sender initials
         this.messageHash = messageText.hashCode() + "_" + sender.substring(0, 2).toUpperCase();
     }
 
-    Message(int i, String recipient, String messageText) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    // Optional: support constructor without sender
+    public Message(int messageNumber, String recipient, String messageText) {
+        this(messageNumber, "DEFAULT", recipient, messageText);
     }
 
     public String getMessageID() { return messageID; }
@@ -37,6 +36,14 @@ public class Message {
     public String getSender() { return sender; }
     public String getRecipient() { return recipient; }
     public String getMessageText() { return messageText; }
+
+    public String printMessage() {
+        return "To: " + recipient + "\nMessage: " + messageText;
+    }
+
+    public String sendMessage() {
+        return "Message sent to " + recipient + "!";
+    }
 
     @Override
     public String toString() {
@@ -47,13 +54,4 @@ public class Message {
                "\nMessage Hash: " + messageHash +
                "\nMessage Text: " + messageText + "\n";
     }
-
-    String printMessage() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
-
-    String sendMessage() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
 }
-

@@ -121,20 +121,6 @@ public class MessageTest {
     }
 
     /**
-     * Test of toString method, of class Message.
-     */
-    @Test
-    public void testToString() {
-        System.out.println("toString");
-        Message instance = null;
-        String expResult = "";
-        String result = instance.toString();
-        assertEquals(expResult, result);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
-
-    /**
      * Test of printMessage method, of class Message.
      */
     @Test
@@ -157,6 +143,20 @@ public class MessageTest {
         Message instance = null;
         String expResult = "";
         String result = instance.sendMessage();
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of toString method, of class Message.
+     */
+    @Test
+    public void testToString() {
+        System.out.println("toString");
+        Message instance = null;
+        String expResult = "";
+        String result = instance.toString();
         assertEquals(expResult, result);
         // TODO review the generated test code and remove the default call to fail.
         fail("The test case is a prototype.");
